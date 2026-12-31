@@ -1,0 +1,46 @@
+{
+  "model": "llama3.1:8b-instruct-q4_K_M",
+  "options": {
+    "temperature": 0.95,
+    "top_p": 0.92,
+    "repeat_penalty": 1.1,
+    "num_predict": 1600,
+    "num_ctx": 4096
+  },
+  "seed": 42,
+  "per_label": 150,
+  "prompt": "Write fictional English messages from different residents to city hall.\nEvery message must have one clear primary request within this scope: {scope}\nFocus on {focus}. Vary subtopics, specificity, sentence structure and openings.\nMix urgent, neutral, frustrated and polite voices. Include terse phone fragments,\ninformal notes, specific observations and several multi-sentence emails (max 65 words).\nNo personal names, exact addresses, contact details, signatures, headings or labels.\nReturn a JSON object with key \"messages\" containing 15 distinct strings.",
+  "focus": [
+    "new experiences",
+    "recurring issues",
+    "accessibility",
+    "seasonal changes",
+    "requests for follow-up",
+    "weekend experiences",
+    "neighborhood impact",
+    "unexpected changes",
+    "constructive proposals",
+    "daily routines"
+  ],
+  "scopes": [
+    "Street surfaces, sidewalks, signals and bridges. Transit service goes to transit.",
+    "Non-emergency policing, patrols and crime prevention. Physical repairs go to the asset owner.",
+    "Trash, recycling, dumping and street litter. Sewer problems go to utilities.",
+    "Park facilities, trails and recreation programs. Use waste for rubbish pickup.",
+    "Water, sewer, drainage and municipal power service. Charges go to administration.",
+    "Rental conditions, neglected buildings and property code violations. Permit processing goes to administration.",
+    "Bus, rail and paratransit operations and stop facilities. Refund requests go to administration.",
+    "Taxes, charges, refunds, licenses and permits. Service outages go to utilities.",
+    "Requests to address an employee\u2019s behavior or recognize staff. Route unresolved service requests by topic.",
+    "Citywide suggestions or praise with no specific service or employee target. Topic-specific praise stays with its service."
+  ],
+  "special_scopes": {
+    "staff_conduct": "Every message must explicitly describe how a city employee treated a resident.\nVary the job (clerk, inspector, driver, receptionist, librarian, municipal worker).\nDescribe rude behavior, kindness, disrespect, professionalism, dismissiveness or praise.\nThe only request is staff recognition or investigation of employee conduct.\nNever request a service repair. Mention the employee or role in EVERY message.",
+    "general_feedback": "Every message must propose or praise a citywide civic engagement idea.\nWrite only about citywide communication, resident surveys, transparency, public meetings,\ncommunity events, newsletters, city information, participation or community outreach.\nDo not mention any specific department, physical repairs or individual employees."
+  },
+  "counts": {
+    "train": 1200,
+    "validation": 150,
+    "test": 150
+  }
+}

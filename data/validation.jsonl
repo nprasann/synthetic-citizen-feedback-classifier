@@ -1,0 +1,150 @@
+{"text": "There are rats scurrying around 2nd floor unit #4 in our building, when will maintenance attend to this problem?", "label": "housing"}
+{"text": "The weekend bus schedule doesn't reflect current traffic conditions. More dynamic updates are needed for efficient travel.", "label": "transit"}
+{"text": "Concerning City Employee Conduct, I witnessed a municipal worker using foul language with a colleague while on duty. This was on the corner of Oak and Maple Streets last week.", "label": "staff_conduct"}
+{"text": "Dear Mayor's Office, The neglected lot on Elm St is an eyesore. What are the procedures for getting it cleaned up?", "label": "housing"}
+{"text": "Can you please refund the permit fee for my cancelled construction project?", "label": "administration"}
+{"text": "Library user complaint: Librarian Patel wasn't very helpful when I asked for assistance with cataloging my own books - disappointing experience.", "label": "staff_conduct"}
+{"text": "There's a huge rat infestation behind our dumpster, it's been months since we last saw someone from your department.", "label": "waste"}
+{"text": "I'm writing to request an adjustment in my water bill due to the recent meter reading mistake.", "label": "administration"}
+{"text": "just got a ticket for running a red light due to faulty signal timing - help!", "label": "roads"}
+{"text": "Why is it that every spring, our bike trail gets overrun with weeds again?", "label": "parks"}
+{"text": "There's a strong odor of sewage on Church St. Please investigate.", "label": "utilities"}
+{"text": "Can someone look into the delay in processing my license renewal? I need it ASAP for work.", "label": "administration"}
+{"text": "Water supply restored but now I have to deal with all this murky backwash from the pipes!", "label": "utilities"}
+{"text": "Why not organize some community potluck dinners to foster neighborhood connections?", "label": "general_feedback"}
+{"text": "Our neighbor has way too many recyclables and it's taking up all the space", "label": "waste"}
+{"text": "Inspector Wilson gave me clear instructions and a nice brochure about local regulations - refreshing change from some colleagues.", "label": "staff_conduct"}
+{"text": "There's a tree branch hanging over the sidewalk on Hill St, creating a hazard for walkers.", "label": "roads"}
+{"text": "Follow-up on the status of my small business permit application from two weeks ago.", "label": "administration"}
+{"text": "I'm concerned that some of us still don't have access to our local library's online resources. Can we increase digital equity in the city?", "label": "general_feedback"}
+{"text": "Can you confirm the timeline for resurfacing High St? The current condition is unsuitable for cyclists and pedestrians alike.", "label": "roads"}
+{"text": "Please repair the broken swing set in Oakwood Park ASAP.", "label": "parks"}
+{"text": "There are no audio announcements at the bus stops for passengers with hearing impairments. Why not?", "label": "transit"}
+{"text": "I don't get why I got charged for municipal power when I'm not even connected to it! Can you explain this?", "label": "utilities"}
+{"text": "The 'low-pressure alert' message from City Hall is still being displayed on our faucets, even though we paid for the upgrade last month.", "label": "utilities"}
+{"text": "Municipal worker did not clear the snow from the sidewalk in front of my business. Can we get it done ASAP, please?", "label": "staff_conduct"}
+{"text": "To Whom It May Concern: could you please investigate the excessive litter in the neighborhood? We need help.", "label": "waste"}
+{"text": "There's still a lot of debris from last week's storm blocking our sidewalks; can you please get it cleared out for us pedestrians.", "label": "waste"}
+{"text": "Please arrange for our broken dumpster to be replaced as soon as possible", "label": "waste"}
+{"text": "I'm worried about the impact of heavy rain on the trails at Maple Woods. Could we get some drainage work done to make it safer for walkers?", "label": "parks"}
+{"text": "Need a traffic signal installed on busy Harrison Rd to improve safety", "label": "roads"}
+{"text": "Our city needs a robust community outreach program, especially in areas with high immigrant populations.", "label": "general_feedback"}
+{"text": "Can you please reduce the property tax rate to something reasonable? It's eating into my retirement savings.", "label": "administration"}
+{"text": "I need help ASAP! My tenant is not paying rent for months now and the building management won't do anything.", "label": "housing"}
+{"text": "Why are there no bus shelters at major stops? Riders get soaked when it rains!", "label": "transit"}
+{"text": "It would be super helpful if there were regular crime prevention workshops open to the public.", "label": "safety"}
+{"text": "We need to fix the bus stop on Elm St - it's not wheelchair accessible.", "label": "transit"}
+{"text": "Regarding the recent hike in recycling fees, can you explain how it will be used?", "label": "administration"}
+{"text": "Can someone please explain why my power usage is being tracked as an average of 100W when I'm actually using about 1kW?", "label": "utilities"}
+{"text": "There have been several instances of people rummaging through our neighborhood bins. Can the police do something about it?", "label": "safety"}
+{"text": "Phone call: 'We need someone to check on water pressure on Beech St.'", "label": "utilities"}
+{"text": "Paratransit fares too high; consider implementing reduced rates or discounts for seniors.", "label": "transit"}
+{"text": "There's been a string of car break-ins on this street. Can we get extra patrols during the day as well?", "label": "safety"}
+{"text": "The receptionist at City Hall is extremely disorganized and seemed put off when I requested assistance with a question. Can they be retrained?", "label": "staff_conduct"}
+{"text": "The driver who collects our trash is always on time and courteous! He even waved hello when he saw us outside.", "label": "staff_conduct"}
+{"text": "Came across some kids vandalizing the street signs on my way home today. Can you please send someone over?", "label": "safety"}
+{"text": "I have some concerns about the behavior of one of our municipal employees who appeared to be 'on his phone' while working on our neighborhood's irrigation system.", "label": "staff_conduct"}
+{"text": "Can you please do something about the aggressive geese in Maplewood Park? They're a nuisance and it's getting out of hand.", "label": "parks"}
+{"text": "Hi, regarding the recent rail construction: can you provide an update on expected completion dates and travel disruptions?", "label": "transit"}
+{"text": "Taxes have increased again! How can we afford this?! Do something!", "label": "administration"}
+{"text": "Please look into increasing police visibility during late-night hours in our neighborhood. Safety concerns with all the recent incidents.", "label": "safety"}
+{"text": "Receptionist at City Hall took my complaint seriously and explained procedures clearly - impressive customer service.", "label": "staff_conduct"}
+{"text": "Please fix sewer backup at my apt, it's getting worse by the hour.", "label": "utilities"}
+{"text": "The new development near us doesn't pay its sewer charges for months now. Someone needs to look into it.", "label": "administration"}
+{"text": "Please make sure to include us in any future construction projects nearby. The noise and mess are getting ridiculous.", "label": "housing"}
+{"text": "A new community event app could help streamline engagement with upcoming citywide events.", "label": "general_feedback"}
+{"text": "I'm so tired of finding out about public meetings on the day they're happening. Can we get earlier notifications?", "label": "general_feedback"}
+{"text": "Concerned about lack of transparency in proposed policy changes – can we get updates online?", "label": "general_feedback"}
+{"text": "URGENT: pothole at 3rd St & Main Ave is causing major damage to cars - please send someone ASAP.", "label": "roads"}
+{"text": "I've noticed the new rail line doesn't have elevators at all stations. Can we get those installed ASAP so passengers with mobility issues can use it?", "label": "transit"}
+{"text": "The bike rack outside the community center has been vandalized again. It needs to be replaced.", "label": "safety"}
+{"text": "URGENT: Fix the broken swing in Oakwood Park ASAP! Kids can't play on it.", "label": "parks"}
+{"text": "Why aren't we getting more transparency on the budget process? Can we have some clear updates online?", "label": "general_feedback"}
+{"text": "Someone needs to fix the uneven pavement near the bike path on 2nd St - it's a hazard for cyclists!", "label": "roads"}
+{"text": "This drainage pipe is clogged, needs serious cleaning ASAP so we don't flood the basement.", "label": "utilities"}
+{"text": "I saw a suspicious person lurking around the ATM down the street last night. Could you do something about it?", "label": "safety"}
+{"text": "Please address this issue of raccoons rummaging through garbage cans in my backyard immediately!", "label": "housing"}
+{"text": "Can we get some new street signs for our neighborhood? The old ones are fading fast.", "label": "roads"}
+{"text": "I've been noticing that the traffic lights at Main and Oak are taking too long to change in one direction. Please take a look.", "label": "roads"}
+{"text": "To Whom It May Concern, the bus schedule online is outdated. Can we get an update?", "label": "transit"}
+{"text": "Somebody needs to clean up after those dogs on 5th Street. It's disgusting!", "label": "waste"}
+{"text": "Phone call: 'I spoke with the inspector about a noise complaint, but they seemed completely uninterested in resolving the issue.'", "label": "staff_conduct"}
+{"text": "(phone message) Hey, can you make sure there are more visible police presence in this area? Been noticing way too many break-ins lately", "label": "safety"}
+{"text": "Phone call: 'Hey, why don't you have Braille signs at every bus stop like other cities do? It's basic accessibility 101!'", "label": "transit"}
+{"text": "Can we please get more information online about upcoming city council elections?", "label": "general_feedback"}
+{"text": "Why do we still have graffiti on the park benches near Central Park? This looks uninviting for residents.", "label": "parks"}
+{"text": "'Hello? Why did the tennis courts close on Saturday?' Please reschedule soon. We love playing tennis", "label": "parks"}
+{"text": "The new pedestrian signals on Cedar Ave are amazing and making a huge difference for locals", "label": "roads"}
+{"text": "Can someone please fix the broken lid on the recycling bin at the corner of Elm and Maple? It's making it difficult to recycle properly.", "label": "waste"}
+{"text": "Is it possible for the police to put up some signs warning people about pickpocketing in crowded areas?", "label": "safety"}
+{"text": "This weekend, I saw people dumping furniture down by the creek. Not cool.", "label": "waste"}
+{"text": "There are huge piles of construction debris behind our building again this weekend.", "label": "waste"}
+{"text": "I'd like to start a volunteer gardening group at Eastside Community Garden", "label": "parks"}
+{"text": "Need some officers to respond ASAP. Someone's smashed my neighbor's window on Pine St.", "label": "safety"}
+{"text": "Can we get a clarification on the new recycling program? I'm still getting fines for wrong bin usage.", "label": "administration"}
+{"text": "In regards to rental conditions, please clarify what constitutes a valid safety inspection report (Section 7)", "label": "housing"}
+{"text": "Hey, the bus stop on Main St is flooded again. Can someone fix it ASAP?", "label": "transit"}
+{"text": "We need more public space for community events; how about a city park?", "label": "general_feedback"}
+{"text": "The annual WinterFest celebrations were fantastic! We need more community events like these throughout the year.", "label": "general_feedback"}
+{"text": "To Whom It May Concern, Librarian today helped me find a rare book without any assistance. Their professionalism and knowledge were exceptional. Would like to express my gratitude publicly.", "label": "staff_conduct"}
+{"text": "Can we please schedule regular community meetings for the mayor and council members to discuss important issues?", "label": "general_feedback"}
+{"text": "Just had my second break-in this year. Can you send a unit to patrol our neighborhood more frequently?", "label": "safety"}
+{"text": "Hi, I'm calling about the rail station renovations. Are you going to add more seats?", "label": "transit"}
+{"text": "This is unacceptable! We shouldn't have to pay both parking meter fees AND street cleaning taxes!", "label": "administration"}
+{"text": "Requesting increased security measures for local businesses. We've had a string of robberies.", "label": "safety"}
+{"text": "Piles of recyclables are piling up at the corner of Oakwood and Elmwood due to unclear sorting procedures.", "label": "waste"}
+{"text": "Phone call (long conversation): Municipal worker Kim listened attentively to my concerns about noise pollution and explained solutions in depth. Much appreciated!", "label": "staff_conduct"}
+{"text": "My house is flooding due to clogged sewer pipes. Come and unblock it before we're knee-deep in waste.", "label": "utilities"}
+{"text": "Need better lighting along the rail line to prevent crime; install motion-sensitive lamps, stat.", "label": "transit"}
+{"text": "We're concerned about speeding cars in our neighborhood. Could you install speed bumps or put up warning signs?", "label": "safety"}
+{"text": "Need assistance with filling out paperwork for small business license renewals.", "label": "administration"}
+{"text": "I've observed that recyclables are often mixed with regular trash. Remind residents to separate properly.", "label": "waste"}
+{"text": "I've noticed a trend of shoplifters targeting our convenience store on Main St. Can you please increase patrols in the area? Maybe install some CCTV?", "label": "safety"}
+{"text": "I'm concerned about the safety of children near the abandoned swings at Woodland Park", "label": "parks"}
+{"text": "Phone call: 'Can you fix the baseball field at Oakwood Park? The dugouts are collapsing.'", "label": "parks"}
+{"text": "The old warehouse on 3rd Street has been abandoned for years. Can we get it demolished?", "label": "housing"}
+{"text": "Recycling instructions are confusing. Can you provide clearer guidelines and signs?", "label": "waste"}
+{"text": "Dear Sir/Madam, we're concerned about the recent decrease in municipal power supply to our neighborhood. Can you provide insight or assistance?", "label": "utilities"}
+{"text": "The bus schedule on Saturdays is inadequate for people who work late shifts. Please adjust the last departure time to at least 11pm.", "label": "transit"}
+{"text": "The trail maintenance crew did an amazing job clearing the fallen leaves last week! Can they come back to tidy up some of the harder-to-reach areas?", "label": "parks"}
+{"text": "I've taken photos of the mold growing in my bathroom (subject line: Moldy bathroom)", "label": "housing"}
+{"text": "Just witnessed Receptionist Patel assisting an elderly woman with her paperwork, going above and beyond to ensure everything was done correctly. Great job!", "label": "staff_conduct"}
+{"text": "This is getting ridiculous... again: the same broken trash can on 2nd St that nobody seems to care about.", "label": "waste"}
+{"text": "A request to improve street lighting at school bus stops for increased visibility and safety.", "label": "roads"}
+{"text": "Dear city officials, I'm concerned about the recent sewer flooding in our area. Is there a plan to address this issue? - Sincerely, A Concerned Resident", "label": "utilities"}
+{"text": "Urgent: The driver of garbage truck #34 was speeding down Main St yesterday morning. I saw him nearly hit a pedestrian!", "label": "staff_conduct"}
+{"text": "Please add more benches to the Riverwalk trail. We love taking walks, but tired feet need a break!", "label": "parks"}
+{"text": "Please repair the broken pavement on Elm St ASAP as it's becoming a hazard during winter snowfall.", "label": "housing"}
+{"text": "Tenant is causing issues, can we please check the lease agreement?", "label": "housing"}
+{"text": "Can you please increase patrols around the intersection of Elm and Oak? There have been multiple near-miss incidents at rush hour.", "label": "safety"}
+{"text": "Hi, I'm writing to request a permit for a backyard shed, as the one I built 5 years ago is now too small.", "label": "administration"}
+{"text": "What happened to the evening train service this weekend? Why was it cancelled?", "label": "transit"}
+{"text": "Why aren't there any resident surveys about transportation options in our area?! We need better ways to get around, stat.", "label": "general_feedback"}
+{"text": "There's a huge puddle in front of Maple St that's causing traffic issues. Can someone please fix it?", "label": "housing"}
+{"text": "I was treated like dirt by the clerk who helped me with a permit application. Unprofessional, dismissive, and rude.", "label": "staff_conduct"}
+{"text": "The sewer odors emanating from the nearby alleyway have reached unbearable levels. Immediate intervention required.", "label": "utilities"}
+{"text": "Why is there never anyone fixing the broken traffic light at 5th and Main? It's been like this for weeks now.", "label": "roads"}
+{"text": "Why do some streets still lack public Wi-Fi? Can we speed up this process?", "label": "general_feedback"}
+{"text": "There are broken windows on the 3rd floor, please get them fixed ASAP!", "label": "housing"}
+{"text": "Don't forget to refund my permit fee for the canceled festival last month.", "label": "administration"}
+{"text": "Just a heads-up that there's graffiti on the trail bridge near Maple Avenue. Not sure if you're aware, but it might be a good idea to get it removed soon.", "label": "parks"}
+{"text": "Fix the overflowing dumpster at 5th & Main ASAP, please!", "label": "waste"}
+{"text": "Dear City Hall, I'm reporting a broken fire extinguisher in the kitchen of our apartment building. This is unacceptable.", "label": "housing"}
+{"text": "Dear Sir/Madam, I'm writing to report a power outage in my area. Could you please expedite the restoration process?", "label": "utilities"}
+{"text": "Dear City Officials, what's the process for reporting neglected buildings? Can you make it easier to report them?", "label": "housing"}
+{"text": "The contractor who rebuilt Main St didn't meet zoning standards. Enforce compliance.", "label": "housing"}
+{"text": "Why isn't there an online map of community events? It's hard to keep track without searching multiple websites.", "label": "general_feedback"}
+{"text": "Phone call log*... 'Hi, we've got a sewage backup issue at our residence. Can someone come and fix it ASAP?'", "label": "utilities"}
+{"text": "Phone call log: Driver on duty last week honked excessively at me for no reason, almost causing a collision. Asking for an investigation into this employee's driving habits.", "label": "staff_conduct"}
+{"text": "Is there a way to stop people from dumping construction debris on our residential streets?", "label": "waste"}
+{"text": "There's a big hole on the sidewalk near the park where people walk their dogs, can you fill it before someone slips?", "label": "roads"}
+{"text": "Frustrated here...Why is the skate park closed again? When will it reopen?", "label": "parks"}
+{"text": "Why are there no clear signs indicating upcoming community events in our neighborhood?", "label": "general_feedback"}
+{"text": "The new playground equipment at Maple Street Park is a great addition! Can we have more like it in other parks?", "label": "parks"}
+{"text": "The new development across the street has significantly increased our water usage charges. Can this be reassessed?", "label": "administration"}
+{"text": "Someone needs to investigate why there are always delays on route 22 during rush hour.", "label": "transit"}
+{"text": "Yeah, hi? There's a huge pothole on my street...can you please send someone?", "label": "roads"}
+{"text": "URGENT: Power outage on Elm St. Repair crew needs to come ASAP!", "label": "utilities"}
+{"text": "I just tried to cross the street at the 5-way intersection downtown and almost got hit. Fix it now!", "label": "roads"}
+{"text": "Why do I get charged for parking at my own house?", "label": "administration"}
+{"text": "Have you considered implementing pedestrian-only hours on weekends in our downtown area?", "label": "roads"}

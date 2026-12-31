@@ -8,7 +8,6 @@ import re
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-from .data_validate import validate_record
 from .labels import LABELS, SCOPES
 
 MODEL = "llama3.1:8b-instruct-q4_K_M"
@@ -20,13 +19,27 @@ Mix urgent, neutral, frustrated and polite voices. Include terse phone fragments
 informal notes, specific observations and several multi-sentence emails (max 65 words).
 No personal names, exact addresses, contact details, signatures, headings or labels.
 Return a JSON object with key "messages" containing 15 distinct strings."""
+SPECIAL = {
+    "staff_conduct": """Every message must explicitly describe how a city employee treated a resident.
+Vary the job (clerk, inspector, driver, receptionist, librarian, municipal worker).
+Describe rude behavior, kindness, disrespect, professionalism, dismissiveness or praise.
+The only request is staff recognition or investigation of employee conduct.
+Never request a service repair. Mention the employee or role in EVERY message.""",
+    "general_feedback": """Every message must propose or praise a citywide civic engagement idea.
+Write only about citywide communication, resident surveys, transparency, public meetings,
+community events, newsletters, city information, participation or community outreach.
+Do not mention any specific department, physical repairs or individual employees.""",
+}
 FOCUS = ("new experiences", "recurring issues", "accessibility", "seasonal changes",
          "requests for follow-up", "weekend experiences", "neighborhood impact",
          "unexpected changes", "constructive proposals", "daily routines")
 
 
 def clean(text):
+    text = re.sub(r"\b\d{1,6}\s+(?=(?:[\w'-]+\s+){1,3}(?:St|Street|Ave|Avenue|Road|Rd|Blvd|Boulevard|Way|Drive|Dr|Lane|Ln|Court|Ct|Place|Pl)\b)", "", text, flags=re.I)
+    text = re.sub(r"(?:\+?1[ .-]?)?(?:\(?\d{3}\)?[ .-]?)?\d{3}[ .-]\d{4}\b", "(number removed)", text)
     text = re.sub(r"^\s*(?:[-*•]|\d+[.)]|(?:feedback|message|complaint)\s*:)", "", text, flags=re.I)
+    text = re.sub(r"^(?:email|phone|mobile|sms|text message|text|note|subject|fwd|message|complaint|feedback)\s*:\s*", "", text, flags=re.I)
     return " ".join(text.strip(' \n`"“”').split())
 
 
@@ -35,7 +48,7 @@ def key(text):
 
 
 def request_batch(endpoint, model, label, batch, seed):
-    prompt = PROMPT.format(scope=SCOPES[label][0], focus=FOCUS[batch % len(FOCUS)])
+    prompt = PROMPT.format(scope=SPECIAL.get(label, SCOPES[label][0]), focus=FOCUS[batch % len(FOCUS)])
     payload = dict(model=model, prompt=prompt, stream=False, format="json",
                    options={**OPTIONS, "seed": seed})
     req = Request(endpoint.rstrip("/") + "/api/generate", json.dumps(payload).encode(),
@@ -54,6 +67,8 @@ def write_rows(path, rows):
 
 
 def generate(args):
+    from .review import eligible
+
     n = args.per_label
     if not 150 <= n <= 200 or n % 10:
         raise ValueError("Use a multiple of ten between 150 and 200.")
@@ -73,18 +88,19 @@ def generate(args):
     for i, label in enumerate(LABELS):
         rows = []
         for batch in range(40):
-            path = cache / f"{label}-{batch}.json"
+            prefix = "focused-" if label in SPECIAL else ""
+            path = cache / f"{prefix}{label}-{batch}.json"
             if not path.exists():
                 items = request_batch(args.endpoint, args.model, label, batch, args.seed + 100*i + batch)
                 path.write_text(json.dumps(items))
             for item in json.loads(path.read_text()):
+                if isinstance(item, dict):
+                    item = item.get("text")
                 if not isinstance(item, str):
                     continue
                 text = clean(item)
                 row = dict(text=text, label=label)
-                if (len(text.split()) < 3 or key(text) in seen or not key(text)
-                        or re.search(r"@|https?://|\d{7}|\[|\]|as an ai", text, re.I)
-                        or validate_record(row, 1)):
+                if key(text) in seen or not eligible(label, text):
                     continue
                 seen.add(key(text))
                 rows.append(row)
@@ -104,6 +120,7 @@ def generate(args):
         rng.shuffle(rows)
         write_rows(out / f"{name}.jsonl", rows)
     write_rows(out / "preview.jsonl", preview)
+    settings["special_scopes"] = SPECIAL
     settings["counts"] = {k: len(v) for k, v in splits.items()}
     (out / "generation.json").write_text(json.dumps(settings, indent=2))
 

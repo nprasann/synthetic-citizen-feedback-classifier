@@ -10,11 +10,11 @@ metrics: [accuracy, f1, precision, recall]
 ---
 # Citizen feedback classifier
 
-**Planned release · training and evaluation pending**
+**Evaluated locally**
 
 DistilBERT assigns one English municipal message to a service queue. The intended use is assisted routing for human review. For example, a resident disputing a water charge needs the billing team, while a resident reporting low pressure needs the water utility.
 
-Project destinations · [Code](https://github.com/nprasann/synthetic-citizen-feedback-classifier) · [Model](https://huggingface.co/nprasann/citizen-feedback-classifier) · [Dataset](https://huggingface.co/datasets/nprasann/synthetic-citizen-feedback-dataset)
+Project links · [Code](https://github.com/nprasann/synthetic-citizen-feedback-classifier) · [Model](https://huggingface.co/nprasann/citizen-feedback-classifier) · [Dataset](https://huggingface.co/datasets/nprasann/synthetic-citizen-feedback-dataset)
 
 ## Routing guide
 
@@ -35,11 +35,15 @@ Use the requested remedy. If two requests have equal priority, use the first exp
 
 ## Synthetic corpus
 
-Target · 1,500 messages across ten categories, 150 per category. Each category contributes 120 training, 15 validation and 15 test messages. Totals are 1,200 / 150 / 150 (80/10/10).
+Recorded run · 1,500 messages across ten categories, 150 per category. Each category contributes 120 training, 15 validation and 15 test messages. Totals are 1,200 / 150 / 150 (80/10/10).
 
 Built with Llama · Ollama tag `llama3.1:8b-instruct-q4_K_M` with `{"temperature": 0.95, "top_p": 0.92, "repeat_penalty": 1.1, "num_predict": 1600, "num_ctx": 4096}`. Batch seeds start at 42 plus 100 times the zero-based class index plus the batch index.
 
-The [generator](https://github.com/nprasann/synthetic-citizen-feedback-classifier/blob/main/src/feedback_classifier/generate.py) requests 15 fictional messages per batch using the queue scope and rotating situations. It mixes terse mobile notes and emails, four tones and different levels of detail. The requested queue supplies the label. Cleanup removes numbering and excess whitespace, rejects malformed or sensitive-looking entries and deduplicates globally ignoring punctuation, spaces and case. Each class is shuffled separately before splitting. Ollama versions and hardware can change generated wording even with fixed seeds.
+The [generator](https://github.com/nprasann/synthetic-citizen-feedback-classifier/blob/main/src/feedback_classifier/generate.py) requests 15 fictional messages per batch using the queue scope and rotating situations. It mixes terse mobile notes and emails, four tones and different levels of detail. The requested queue supplies the label. Staff messages focus on employee behavior. General feedback focuses on citywide participation and communication. Cleanup strips list markers, common channel prefixes, house numbers and phone-like patterns, rejects malformed or sensitive-looking entries and deduplicates globally ignoring punctuation, spaces and case. The [screening rules](https://github.com/nprasann/synthetic-citizen-feedback-classifier/blob/main/src/feedback_classifier/review.py) require a topic term and exclude common overlaps such as park litter. This can favor obvious vocabulary and remove difficult cases. Each class is shuffled separately before splitting. Ollama versions and hardware can change generated wording even with fixed seeds.
+
+## Architecture and provenance
+
+The encoder reads up to 160 WordPiece tokens. A sequence classification head maps the first token representation to ten logits. Softmax ranks the queues. The run uses DistilBERT revision `12040accade4e8a0f71eabdb258fecc2e7e948be`, Ollama 0.40.26 and Llama manifest `46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e`. See the [Llama 3.1 license](https://www.llama.com/llama3_1/license/) for the generator terms.
 
 ## Limitations and responsible use
 
@@ -47,7 +51,38 @@ The training design relies entirely on synthetic Llama-generated messages. Promp
 
 ## Test performance
 
-Pending generation and training. No held-out results are available.
+Accuracy 88.00% · Macro F1 0.8798 · Weighted F1 0.8798
+
+| Category | Precision | Recall | F1 | Support |
+|---|---:|---:|---:|---:|
+| roads | 0.8125 | 0.8667 | 0.8387 | 15 |
+| safety | 1.0000 | 0.8000 | 0.8889 | 15 |
+| waste | 0.7778 | 0.9333 | 0.8485 | 15 |
+| parks | 1.0000 | 0.9333 | 0.9655 | 15 |
+| utilities | 0.9333 | 0.9333 | 0.9333 | 15 |
+| housing | 0.7692 | 0.6667 | 0.7143 | 15 |
+| transit | 0.8750 | 0.9333 | 0.9032 | 15 |
+| administration | 0.7778 | 0.9333 | 0.8485 | 15 |
+| staff_conduct | 1.0000 | 0.8000 | 0.8889 | 15 |
+| general_feedback | 0.9375 | 1.0000 | 0.9677 | 15 |
+
+### Confusion matrix
+
+Rows show true classes. Columns show predictions in the same numbered order.
+
+| Class |1|2|3|4|5|6|7|8|9|10|
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 roads |13|0|0|0|0|1|1|0|0|0|
+| 2 safety |2|12|0|0|0|1|0|0|0|0|
+| 3 waste |0|0|14|0|0|1|0|0|0|0|
+| 4 parks |0|0|0|14|0|0|0|0|0|1|
+| 5 utilities |0|0|0|0|14|0|0|1|0|0|
+| 6 housing |1|0|1|0|1|10|0|2|0|0|
+| 7 transit |0|0|1|0|0|0|14|0|0|0|
+| 8 administration |0|0|1|0|0|0|0|14|0|0|
+| 9 staff_conduct |0|0|1|0|0|0|1|1|12|0|
+| 10 general_feedback |0|0|0|0|0|0|0|0|0|15|
+
 
 ## Quick inference after publication
 
@@ -57,6 +92,14 @@ from transformers import pipeline
 route = pipeline("text-classification", model="nprasann/citizen-feedback-classifier")
 print(route("Our recycling cart was skipped again.", truncation=True, max_length=160))
 ```
+
+## Training history
+
+| Epoch | Mean logged training loss | Validation loss | Validation macro F1 |
+|---|---:|---:|---:|
+| 1 | 1.3477 | 0.5255 | 0.8926 |
+| 2 | 0.2421 | 0.3500 | 0.8937 |
+| 3 | 0.0849 | 0.4124 | 0.9000 |
 
 ## Reproduce the run
 

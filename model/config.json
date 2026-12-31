@@ -1,0 +1,48 @@
+{
+  "activation": "gelu",
+  "architectures": [
+    "DistilBertForSequenceClassification"
+  ],
+  "attention_dropout": 0.1,
+  "dim": 768,
+  "dropout": 0.1,
+  "hidden_dim": 3072,
+  "id2label": {
+    "0": "roads",
+    "1": "safety",
+    "2": "waste",
+    "3": "parks",
+    "4": "utilities",
+    "5": "housing",
+    "6": "transit",
+    "7": "administration",
+    "8": "staff_conduct",
+    "9": "general_feedback"
+  },
+  "initializer_range": 0.02,
+  "label2id": {
+    "administration": 7,
+    "general_feedback": 9,
+    "housing": 5,
+    "parks": 3,
+    "roads": 0,
+    "safety": 1,
+    "staff_conduct": 8,
+    "transit": 6,
+    "utilities": 4,
+    "waste": 2
+  },
+  "max_position_embeddings": 512,
+  "model_type": "distilbert",
+  "n_heads": 12,
+  "n_layers": 6,
+  "pad_token_id": 0,
+  "problem_type": "single_label_classification",
+  "qa_dropout": 0.1,
+  "seq_classif_dropout": 0.2,
+  "sinusoidal_pos_embds": false,
+  "tie_weights_": true,
+  "torch_dtype": "float32",
+  "transformers_version": "4.51.3",
+  "vocab_size": 30522
+}
