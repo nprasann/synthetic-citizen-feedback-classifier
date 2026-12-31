@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synthetic-citizen-feedback-classifier"
+version = "0.1.0"
+description = "Synthetic citizen feedback classifier using Hugging Face Transformers."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "synthetic-citizen-feedback-classifier contributors"}]
+dependencies = [
+  "torch==2.7.0",
+  "transformers==4.51.3",
+  "accelerate==1.6.0",
+  "datasets==3.6.0",
+  "evaluate==0.4.3",
+  "scikit-learn==1.6.1",
+  "numpy==2.2.5",
+  "huggingface-hub==0.31.1",
+  "tokenizers==0.21.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.3"]
+
+[project.scripts]
+feedback-classifier-validate = "feedback_classifier.data_validate:main"
+feedback-classifier-train = "feedback_classifier.train:main"
+feedback-classifier-evaluate = "feedback_classifier.evaluate_model:main"
+feedback-classifier-predict = "feedback_classifier.predict:main"
+feedback-classifier-publish = "feedback_classifier.publish_to_hub:main"
+
+[tool.setuptools.packages.find]
+where = ["src", "."]
+include = ["feedback_classifier*", "model*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
